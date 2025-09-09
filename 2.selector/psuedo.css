@@ -1,0 +1,80 @@
+
+
+header>button{
+    background-color: blue;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+}
+/* Psuedo Selector */
+
+header>button:hover{
+    background-color: red;
+    color: black;
+}
+header >button:active{
+    background-color: chartreuse;
+}
+header>ol>li:nth-child(4){
+    color: pink;
+}
+#id{
+    color: blue;
+
+}
+header>ol>li:nth-child(2n+1)
+{
+    background-color: cornflowerblue;
+}
+main{
+    background-color: wheat;
+}
+main>h1{
+    text-align: center;
+     text-decoration: wavy;
+    text-decoration:underline;
+   
+    text-transform: capitalize;
+    text-shadow: 2px 2px 1px blue;
+}
+main>p{
+    font-size: 20px;
+    text-indent: 50px;
+    text-align: justify;
+}
+
+/* Psuedo Element */
+main>p::first-letter{
+    font-size: 50px;
+    color: brown;
+}
+main>p::first-line{
+    font-weight: bold;
+    font-style: italic;
+
+}
+main>h1::after{
+    content: "***";
+    color: chartreuse;
+}
+main>h1::before{
+    content: "***";
+    color: chartreuse;
+}
+main>p::selection{
+    background-color: green;
+    color: pink;
+}
+main >ul>li::marker{
+    color: darkgreen;
+
+}
+main>ul>li:nth-child(2n)::marker
+{
+    color: red;
+}
+/* Psuedo element */
+input[type="text"]{
+    background: wheat;
+
+}

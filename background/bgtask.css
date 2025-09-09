@@ -1,0 +1,38 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+
+.first{
+    height: 100vh;
+    width: 100vw;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    font-weight: bold;
+
+}
+#a{
+    background-image:url(https://wallpapers.com/images/featured-full/hulk-6mm236yblh8z7yed.jpg) ;
+    background-attachment: fixed;
+}
+#b{
+    background-image:url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXux01rMYeSbKmZ3r8rXq88RL339u3peRHnA&s)  ;
+    background-attachment: fixed;
+}
+#c{
+     background-image: url(https://wallpapers.com/images/featured/4k-thor-w4ts66ncsqpxux23.jpg); 
+     background-attachment: fixed;           
+}
+#d{background-image: url(https://i0.wp.com/godofindia.com/wp-content/uploads/2017/05/ajith-kumar-1.jpg?fit=1600%2C866&ssl=1);
+    background-attachment: fixed;
+
+}

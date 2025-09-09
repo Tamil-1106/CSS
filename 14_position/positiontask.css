@@ -1,0 +1,82 @@
+*{
+    padding: 0;
+    margin:0 ;
+    box-sizing: border-box;
+
+}
+nav{
+    background-color: black;
+    height: 60px;
+    width: 100vw;
+    color: green;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    position: fixed;
+}
+nav>ul{
+    display: flex;
+    gap: 30px;
+
+}
+main{
+    width: 100vw;
+    height: 300px;
+    background-color: aqua;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+
+}
+main>.card1{
+    height: 200px;
+    width: 300px;
+    border: 1.5px black solid;
+    justify-content: center;
+    display: flex;
+    background-color: bisque;
+    align-items: center;
+    border-radius: 10px;
+
+}
+main>.card2{
+    height: 200px;
+    width: 300px;
+    border: 1.5px black solid;
+    justify-content: center;
+    display: flex;
+    background-color: bisque;
+     border-radius: 10px;
+     align-items: center;
+
+    
+}
+main>.card3{
+    height: 200px;
+    width: 300px;
+    border: 1.5px black solid;
+    justify-content: center;
+    display: flex;
+    background-color: bisque;
+     border-radius: 10px;
+    align-items: center;
+}
+section{
+    width: 100vw;
+    height: 300px;
+    background-color: blue;
+    display: flex;
+    justify-content: center;
+    
+}
+.down{
+    display: flex;
+    align-items: center;
+}
+.section>.p{
+    color: white;
+    font-size: 20px;
+    display: block;
+    position: sticky;
+}

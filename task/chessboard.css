@@ -1,0 +1,52 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.outer {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: antiquewhite;
+}
+
+.outer > .inner{
+    border: 3px solid black;
+    height: 400px;
+    width: 400px;
+    overflow: hidden;
+    transition: all 2s ease-in-out;
+}
+
+
+.row1{
+    display: flex;
+}
+
+.row2{
+    display: flex;
+}
+
+.b{
+    height: 50px;
+    width: 50px;
+    background-color: black;
+}
+
+.b:hover{
+    transform: scale(1.2);
+}
+.w:hover{
+    transform: scale(1.2);
+}
+
+.w{
+    height: 50px;
+    width: 50px;
+    background-color: white;
+}
+
+
+

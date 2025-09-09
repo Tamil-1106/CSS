@@ -1,0 +1,24 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.container{
+    height: 100vh;
+    background: linear-gradient( orange, white, green);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container>.inner{
+    background-color: white;
+    height: 500px;
+    width: 700px;
+    display: flex;
+    border-radius: 20px;
+
+    background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Ashoka_Chakra.svg/800px-Ashoka_Chakra.svg.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    justify-content: center;
+}

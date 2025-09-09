@@ -1,0 +1,86 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family:'Times New Roman', Times, serif
+}
+.outer{
+    background-color: antiquewhite;
+    height: 100vh;
+    display: flex;
+     justify-content: center;
+    align-items: center;   
+}
+.inner{
+    background-color: aliceblue;
+    height: 70%;
+    width: 70%;
+    border-radius: 10px;
+}
+
+.inner>nav{
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px ;
+}
+.inner>nav>ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    gap: 40px;
+    font-size: 20px;
+}
+.button>#sign{
+    padding: 7px 12px;
+    background-color: blue;
+    color: azure;
+    border-radius: 4px;
+}
+.button>#join{
+    padding: 7px 12px;
+    background-color: rgb(239, 239, 243);
+    color: black;
+    border-radius: 4px;
+}
+.inner>.left{
+    width: 50%;
+    margin-top: 30px;
+    margin-left: 40px;
+   
+}
+.left>h2{
+    font-size: 45px;
+}
+.left>p{
+     justify-content: center;
+    text-align:justify;
+
+}
+.bu1{
+    width: 80%;
+    padding: 10px;
+    border-radius: 4px;
+    margin-top: 15px;
+
+}
+.but{
+    background-color: blue;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 4px;
+}
+.inner>.right>{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid black;
+
+}
+.inner>.right>img{
+    width: 70%;
+    text-align: center;
+    overflow-x: auto;
+}   

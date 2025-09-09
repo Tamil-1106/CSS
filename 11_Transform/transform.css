@@ -1,0 +1,30 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+.outer{
+   height: 100vh;
+   background-image: linear-gradient(to right,red,yellow);
+   display: flex;
+   justify-content: space-around;
+   align-items: center;
+}
+.outer>.box{
+    border: 2px solid black;
+    height: 100px;
+    width: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: azure;
+}
+
+.outer>.box.box:nth-child(2n){
+    background-color: black;
+    color: azure;
+}
+.outer>#b1:hover{
+    transform: translateX(300px);
+}

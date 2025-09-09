@@ -1,0 +1,45 @@
+
+*{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+header{
+    background-color: blueviolet;
+    height: 250px;
+}
+header>p{
+    color: aliceblue;
+    font-size: 20px;
+    font-style: italic;
+    font-weight: bold;
+
+}
+main>ol>li{
+    font-size: 20px;
+    font-style: italic;
+    font-weight: 200;
+    color:green;
+}
+section>h1{
+
+    text-align: center;
+    text-transform: uppercase;
+    text-decoration: underline;
+    letter-spacing: 2px;
+    text-shadow: -2px 2px 5px green;
+                 /*x y blur color*/
+}
+section>p{
+    text-align: justify;
+    word-spacing: 5px;
+    text-indent: 100px;
+    
+    
+}
+article>h3{
+    text-decoration: underline;
+    text-shadow: 3px 3px 5px crimson;
+}
+article>ol>li{
+    font-style: italic;
+    color: darkblue;
+}

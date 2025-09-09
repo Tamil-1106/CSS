@@ -1,0 +1,67 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.card1{
+    height: 250px;
+    width: 400px;
+    background-color: pink;
+    /* padding: 10px ; */
+    /* padding-top: 10px;
+    padding-bottom: 20px;
+    padding-left: 30px;
+    padding-right: 50px; */
+    padding: 10px 20px;
+    margin-bottom: 20px;
+    margin-top: 10px;
+     border: 10px solid black;
+     margin-left: 10px;
+    
+}
+.card1>h2{
+    margin-bottom: 10px;
+
+}
+button{
+    padding: 10px 50px;
+    font-size: 18px;
+    font-weight: bold;
+    text-transform: capitalize;
+    margin-top: 10px;
+    background-color: blueviolet;
+   
+
+}
+button:hover{
+    color: chartreuse;
+
+}
+.card2{
+    padding: 10px;
+    height: 250px;
+    width: 400px;
+    background-color:aqua;
+    margin-left: 10px;
+
+    border-radius: 10px;
+    border-width: 10px;
+    border-style: solid;
+    border-color: deeppink;
+    margin-bottom: 20px;
+   
+}
+.card3{
+    padding: 10px;
+    height: 250px;
+    width: 400px;
+
+    border-top: 5px solid black;
+    border-right: double red;
+    border-bottom: dashed green;
+    border-left: dotted blue;
+    margin-left: 10px;
+}
+.card2>h2{
+    margin: 10px;
+}
